@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<!-- dir signifie direction du texte (direction).
+
+ltr signifie Left To Right → de gauche vers la droite.
+
+👉 Cela indique au navigateur que le texte de la page s’affiche dans le sens occidental classique, comme en :
+
+Français
+
+Anglais
+
+Espagnol
+
+Allemand -->
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cahier des Charges – Todo App CSS-Only – Formation DWWM – MODE 83 Draguignan">
+    <meta name="author" content="Jean-Claude Lugo, formateur chez MODE 83">
+    <meta name="keywords" content="cahier des charges, todo app, css-only, formation, dwwm, mode 83, draguignan">
+    <meta property="og:title" content="Cahier des charges — Todo App CSS-Only | MODE 83">
+    <meta property="og:description" content="Cahier des Charges – Todo App CSS-Only – Formation DWWM – MODE 83 Draguignan">
+    <meta property="og:image" content="https://exemple.com/preview-image.png">
+    <meta property="og:url" content="https://exemple.com/cahier-des-charges-todo-app-css-only">
+    <meta name="twitter:card" content="summary_large_image">
+    
+
+    <!-- Fonts Premium -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- rel="shortcut icon" est obsolète (héritage Internet Explorer).
+
+    type="image/x-icon" est utilisé pour les fichiers .ico, pas pour les .png.
+
+    Les navigateurs modernes (Chrome, Edge, Firefox, Safari) utilisent simplement rel="icon". -->
+    <!-- <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon"> -->
+
+
+    <!-- Favicon standard -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+
+    <!-- Favicon haute résolution -->
+    <link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png">
+
+    <!-- Apple Touch Icon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+    <title>Cahier des charges — Todo App HTML-CSS-Only | MODE 83</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        
+    </style>
+</head>
+<body>
+
+    <!-- ====================================================================
+         NAVIGATION STICKY
+         ==================================================================== -->
+    <nav class="sticky-nav" aria-label="Navigation principale">
+        <div class="nav-inner">
+            <a href="#top" class="nav-brand" aria-label="Retour en haut">
+                <div class="nav-brand-icon" aria-hidden="true"><i class="bi bi-check2-square"></i></div>
+                <div class="nav-brand-text" style="font-size: 26px;">MODE <span>83</span></div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#contexte" style="font-size: 15px;">Contexte</a></li>
+                <li><a href="#architecture" style="font-size: 15px;">Architecture</a></li>
+                <li><a href="#pages" style="font-size: 15px;">Pages</a></li>
+                <li><a href="#techniques" style="font-size: 15px;">Techniques CSS</a></li>
+                <li><a href="#accessibilite" style="font-size: 15px;">Accessibilité</a></li>
+                <li><a href="#etapes" style="font-size: 15px;">Étapes</a></li>
+                <li><a href="#livrables" style="font-size: 15px;">Livrables</a></li>
+                <li><span class="nav-badge" style="font-size: 15px;"><i class="bi bi-stars" aria-hidden="true"></i> DWWM TP Niveau 5</span></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ====================================================================
+         HERO
+         ==================================================================== -->
+    <header class="hero" id="top">
+        <div class="hero-orb hero-orb--gold" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb--violet" aria-hidden="true"></div>
+
+        <div class="hero-content">
+            <div class="hero-eyebrow" style="font-size: 18px;">
+                <i class="bi bi-mortarboard" aria-hidden="true"></i>
+                Titre Professionnel DWWM — Niveau 5
+            </div>
+
+            <h1 class="hero-title">
+                Cahier des charges<br>
+                <span class="highlight"> App</span>
+                <span class="highlight-violet">HTML-CSS-Only</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                Développez une application de gestion de tâches complète utilisant <strong>exclusivement HTML5 et CSS3</strong>, 
+                sans aucune ligne de JavaScript. <br> Un défi technique et créatif qui démontrera votre maîtrise 
+                des fondamentaux du développement front-end devant un jury de certification.
+            </p>
+
+            <div class="hero-meta">
+                <div class="meta-chip">
+                    <i class="bi bi-filetype-html chip-rose" aria-hidden="true"></i>
+                    HTML5 sémantique
+                </div>
+                <div class="meta-chip">
+                    <i class="bi bi-filetype-css chip-sky" aria-hidden="true"></i>
+                    CSS3 avancé
+                </div>
+                <div class="meta-chip">
+                    <i class="bi bi-slash-circle chip-violet" aria-hidden="true"></i>
+                    Zéro JavaScript
+                </div>
+                <div class="meta-chip">
+                    <i class="bi bi-universal-access chip-emerald" aria-hidden="true"></i>
+                    Accessible WCAG
+                </div>
+                <div class="meta-chip">
+                    <i class="bi bi-phone chip-gold" aria-hidden="true"></i>
+                    100% Responsive
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-divider" aria-hidden="true"></div>
+    </header>
+
+    <!-- ====================================================================
+         SECTION 1 — CONTEXTE & OBJECTIFS
+    ==================================================================== -->
+    <section class="section" id="contexte" aria-label="Contexte et objectifs">
+        <span class="section-number" aria-hidden="true">01</span>
+        <h2 class="section-title">Contexte &amp; Objectifs</h2>
+        <p class="section-lead">
+            Dans le cadre de la préparation au <strong>Titre Professionnel Développeur Web et Web Mobile (DWWM)</strong> 
+            de niveau 5, vous devez concevoir et réaliser une application web fonctionnelle. <br> Ce projet vous 
+            permettra de démontrer vos compétences fondamentales en intégration HTML/CSS devant un jury d'examen.
+        </p>
+
+        <div class="grid-2">
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon card-icon--gold"><i class="bi bi-bullseye" aria-hidden="true"></i></div>
+                    <div>
+                        <div class="card-title">Objectif du projet</div>
+                        <div class="card-subtitle">Ce que vous allez construire</div>
+                    </div>
+                </div>
+                <p>
+                    Créer une application <strong>Todo App</strong> <br> (gestionnaire de tâches) entièrement fonctionnelle 
+                    en n'utilisant <strong>que du HTML5 et du CSS3</strong>. <br> L'application simulera un système de navigation 
+                    multi-pages, un système d'onglets, des tâches que l'on peut cocher/décocher, et un formulaire d'édition — 
+                    le tout sans écrire une seule ligne de JavaScript.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon card-icon--violet"><i class="bi bi-trophy" aria-hidden="true"></i></div>
+                    <div>
+                        <div class="card-title">Compétences évaluées</div>
+                        <div class="card-subtitle">Ce que le jury attend</div>
+                    </div>
+                </div>
+                <ul>
+                    <li>Maquetter une application web avec une approche mobile-first</li>
+                    <li>Réaliser une interface utilisateur responsive et accessible</li>
+                    <li>Maîtriser les sélecteurs CSS avancés (<code>:target</code>, <code>:checked</code>, <code>:has()</code>)</li>
+                    <li>Créer des interfaces interactives sans dépendance JavaScript</li>
+                    <li>Intégrer des contenus conformes à la sémantique HTML5</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="callout callout--warning">
+            <i class="bi bi-exclamation-triangle" aria-hidden="true"></i>
+            <div class="callout-content">
+                <div class="callout-title" style="font-size: 18px;">Contrainte absolue</div>
+                <div class="callout-body">
+                    Le fichier final ne doit contenir <strong>aucune balise <code>&lt;script&gt;</code></strong> et 
+                    <strong>aucun attribut événementiel</strong> (<code>onclick</code>, <code>onchange</code>, etc.). 
+                    Toute l'interactivité repose exclusivement sur les capacités natives de HTML5 et CSS3.
+                    Vous partez d'un fichier vide : aucun code n'est fourni.
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ====================================================================
+         SECTION 1 — CONTEXTE & OBJECTIFS
+    ==================================================================== -->
+
+
+
+    <!-- ====================================================================
+         SECTION 2 — ARCHITECTURE TECHNIQUE
+         ==================================================================== -->
+    <section class="section" id="architecture" aria-label="Architecture technique">
+        <span class="section-number" aria-hidden="true">02</span>
+        <h2 class="section-title">Architecture technique</h2>
+        <p class="section-lead">
+            L'application repose sur trois piliers techniques CSS-Only. <br> Vous devrez maîtriser chacun d'eux 
+            pour réussir ce projet. <br> Aucune bibliothèque CSS (Bootstrap, Tailwind…) n'est autorisée — seul 
+            <strong>Bootstrap Icons</strong> est permis pour les icônes.
+        </p>
+
+        <div class="grid-3">
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon card-icon--rose"><i class="bi bi-signpost-split" aria-hidden="true"></i></div>
+                    <div><div class="card-title">Navigation :target</div></div>
+                </div>
+                <p>
+                    Le pseudo-sélecteur <code>:target</code> permet d'afficher une section dont l'<code>id</code> correspond 
+                    au fragment de l'URL <br> (<code>#login</code>, <code>#app</code>, <code>#profile</code>). Combiné avec 
+                    <code>:has()</code>, il simule un routeur SPA complet.SPA signifie Single Page Application (Application à Page Unique). C'est une architecture d'application web où tout le contenu est chargé sur une seule page HTML et où la navigation entre les différentes "pages" de l'application se fait dynamiquement sans recharger la page entière. <br> Par exemple, en ciblant <code>#app</code>, vous pouvez masquer le formulaire de login et afficher le tableau de bord principal.
+                    
+                </p>
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="dot dot--red"></span>
+                        <span class="dot dot--yellow"></span>
+                        <span class="dot dot--green"></span>
+                        CSS — Navigation
+                    </div>
+                    <pre><span class="cmt">/* Masquer login quand #app est ciblé */</span>
+                    <span class="kw">body:has</span>(<span class="tag">#app</span><span class="kw">:target</span>) <span class="tag">#login</span> {
+                        <span class="attr">display</span>: <span class="val">none</span>;
+                    }</pre>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon card-icon--sky"><i class="bi bi-ui-radios" aria-hidden="true"></i></div>
+                    <div><div class="card-title">Onglets par radio</div></div>
+                </div>
+                <p>
+                    Des <code>&lt;input type="radio"&gt;</code> cachés pilotent l'affichage des onglets. Les <code>&lt;label&gt;</code> 
+                    servent de boutons. <br> Le sélecteur <code>:checked ~</code> (frère général) active le contenu 
+                    associé à l'onglet sélectionné.
+                </p>
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="dot dot--red"></span>
+                        <span class="dot dot--yellow"></span>
+                        <span class="dot dot--green"></span>
+                        CSS — Onglets
+                    </div>
+                    <pre><span class="cmt">/* Affiche le contenu de l'onglet actif */</span>
+                    <span class="tag">#tab-login</span><span class="kw">:checked</span> <span class="kw">~</span> <span class="tag">.auth-content</span>
+                    <span class="tag">.login-content</span> {
+                        <span class="attr">display</span>: <span class="val">block</span>;
+                    }</pre>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon card-icon--emerald"><i class="bi bi-check2-circle" aria-hidden="true"></i></div>
+                    <div><div class="card-title">Checkbox + :has()</div></div>
+                </div>
+                <p>
+                    Chaque tâche contient un <code>&lt;input type="checkbox"&gt;</code> caché. <br> Quand il est coché, le sélecteur 
+                    <code>:checked ~</code> applique le style barré. <br> Le sélecteur <code>:has(.todo-check:checked)</code> change 
+                    le fond de tout le conteneur.
+                </p>
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="dot dot--red"></span>
+                        <span class="dot dot--yellow"></span>
+                        <span class="dot dot--green"></span>
+                        CSS — Tâche complétée
+                    </div>
+                    <pre><span class="cmt">/* Fond vert si la tâche est cochée */</span>
+                    <span class="tag">.todo-item</span><span class="kw">:has</span>(<span class="tag">.todo-check</span><span class="kw">:checked</span>) {
+                        <span class="attr">background</span>: <span class="val">#d4edda</span>;
+                    }</pre>
+                </div>
+            </div>
+        </div>
+
+        <div class="callout callout--info">
+            <i class="bi bi-lightbulb" aria-hidden="true"></i>
+            <div class="callout-content">
+                <div class="callout-title" style="font-size: 18px;">Technique bonus — Édition en ligne</div>
+                <div class="callout-body">
+                    Pour afficher/masquer le formulaire de modification d'une tâche, vous utiliserez l'élément natif 
+                    <code>&lt;details&gt;</code> / <code>&lt;summary&gt;</code> de HTML5. <br> Le <code>&lt;summary&gt;</code> sert 
+                    de bouton « Modifier » et le contenu du <code>&lt;details&gt;</code> contient les champs d'édition. <br> 
+                    Aucune classe CSS supplémentaire n'est nécessaire pour le mécanisme d'ouverture/fermeture.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3 — DESCRIPTION DES PAGES
+         ==================================================================== -->
+    <section class="section" id="pages" aria-label="Description des pages">
+        <span class="section-number" aria-hidden="true">03</span>
+        <h2 class="section-title">Description des 3 pages</h2>
+        <p class="section-lead">
+            L'application comporte trois vues principales, chacune dans une <code>&lt;div&gt;</code> identifiée par un <code>id</code> 
+            unique. <br> La navigation entre elles se fait par des liens ancres (<code>&lt;a href="#app"&gt;</code>).
+        </p>
+
+        <!-- PAGE LOGIN -->
+        <div class="card" style="margin-bottom: 32px;">
+            <div class="card-header">
+                <div class="card-icon card-icon--gold"><i class="bi bi-box-arrow-in-right" aria-hidden="true"></i></div>
+                <div>
+                    <div class="card-title">Page 1 — Connexion / Inscription</div>
+                    <div class="card-subtitle">Ancre : <code>#login</code> — Affichée par défaut</div>
+                </div>
+            </div>
+
+            <div style="overflow-x:auto;">
+                <table class="spec-table">
+                    <thead>
+                        <tr>
+                            <th>Élément</th>
+                            <th>Description</th>
+                            <th>Technique CSS</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>En-tête</strong></td>
+                            <td>Titre « Todo App » + sous-titre + icône, fond dégradé violet</td>
+                            <td><code>linear-gradient</code></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Onglets</strong></td>
+                            <td>Deux onglets « Connexion » et « Inscription » qui basculent le formulaire affiché</td>
+                            <td><code>input[type="radio"]</code> + <code>:checked ~</code></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Formulaire Connexion</strong></td>
+                            <td>Champs : identifiant + mot de passe. Bouton « Connexion » = lien vers <code>#app</code></td>
+                            <td><code>&lt;a href="#app"&gt;</code> stylé en bouton</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Formulaire Inscription</strong></td>
+                            <td>Champs : nom d'utilisateur + email (<code>type="email"</code>) + mot de passe (<code>minlength="6"</code>)</td>
+                            <td>Validation CSS native <code>:valid</code> / <code>:invalid</code></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Message d'info</strong></td>
+                            <td>Bandeau explicatif indiquant qu'il s'agit d'une version CSS-Only de démonstration</td>
+                            <td>Bloc statique stylé</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- PAGE APP -->
+        <div class="card" style="margin-bottom: 32px;">
+            <div class="card-header">
+                <div class="card-icon card-icon--emerald"><i class="bi bi-list-check" aria-hidden="true"></i></div>
+                <div>
+                    <div class="card-title">Page 2 — Gestion des tâches</div>
+                    <div class="card-subtitle">Ancre : <code>#app</code> — Page principale</div>
+                </div>
+            </div>
+
+            <div style="overflow-x:auto;">
+                <table class="spec-table">
+                    <thead>
+                        <tr>
+                            <th>Élément</th>
+                            <th>Description</th>
+                            <th>Technique CSS</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>En-tête</strong></td>
+                            <td>Titre + message de bienvenue + liens « Profil » et « Déconnexion ». Fond dégradé.</td>
+                            <td><code>&lt;a href="#profile"&gt;</code> et <code>&lt;a href="#login"&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bandeau stats</strong></td>
+                            <td>3 compteurs : Total, En attente, Terminées (valeurs statiques de démo)</td>
+                            <td>Flexbox + texte statique</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Zone d'ajout</strong></td>
+                            <td>Champ texte + sélecteur de priorité (Basse/Moyenne/Haute) + bouton « Ajouter »</td>
+                            <td>Formulaire décoratif (non fonctionnel sans JS)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Liste de 6 tâches</strong></td>
+                            <td>Tâches de démo avec 3 priorités. Cochable par checkbox. 2 pré-cochées (terminées).</td>
+                            <td><code>input[type="checkbox"]</code> + <code>:checked ~</code> + <code>:has()</code></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Badge priorité</strong></td>
+                            <td>Badge coloré « Haute / Moyenne / Basse » en position absolue dans chaque tâche</td>
+                            <td><code>position: absolute</code> + classes de couleur</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bordure latérale</strong></td>
+                            <td>Rouge (haute), orange (moyenne), vert (basse) sur le bord gauche de chaque tâche</td>
+                            <td><code>border-left: 5px solid</code></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bouton Modifier</strong></td>
+                            <td>Ouvre un formulaire d'édition en ligne sous la tâche</td>
+                            <td><code>&lt;details&gt;</code> / <code>&lt;summary&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Dates</strong></td>
+                            <td>Date de création + date de modification (si différente) avec balise <code>&lt;time&gt;</code></td>
+                            <td>HTML5 sémantique</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- PAGE PROFIL -->
+        <div class="card">
+            <div class="card-header">
+                <div class="card-icon card-icon--violet"><i class="bi bi-person-circle" aria-hidden="true"></i></div>
+                <div>
+                    <div class="card-title">Page 3 — Profil utilisateur</div>
+                    <div class="card-subtitle">Ancre : <code>#profile</code></div>
+                </div>
+            </div>
+
+            <div style="overflow-x:auto;">
+                <table class="spec-table">
+                    <thead>
+                        <tr>
+                            <th>Élément</th>
+                            <th>Description</th>
+                            <th>Technique CSS</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>En-tête</strong></td>
+                            <td>Titre « Profil » + liens « Retour aux tâches » et « Déconnexion »</td>
+                            <td><code>&lt;a href="#app"&gt;</code> et <code>&lt;a href="#login"&gt;</code></td>
+                        </tr>
+                        <tr>
+                            <td><strong>3 onglets</strong></td>
+                            <td>« Vue d'ensemble », « Modifier le profil », « Changer le mot de passe »</td>
+                            <td><code>input[type="radio"]</code> + <code>:checked ~</code></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Vue d'ensemble</strong></td>
+                            <td>Avatar (initiale), grille de 4 stats, informations du compte</td>
+                            <td>CSS Grid <code>auto-fit</code> + <code>minmax()</code></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Modifier le profil</strong></td>
+                            <td>Formulaire : nom d'utilisateur + email (pré-remplis)</td>
+                            <td>Validation CSS <code>:valid</code> / <code>:invalid</code></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Changer le mot de passe</strong></td>
+                            <td>3 champs : mot de passe actuel, nouveau, confirmation (<code>minlength="6"</code>)</td>
+                            <td>Validation CSS native</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4 — TECHNIQUES CSS AVANCÉES
+         ==================================================================== -->
+    <section class="section" id="techniques" aria-label="Techniques CSS avancées à maîtriser">
+        <span class="section-number" aria-hidden="true">04</span>
+        <h2 class="section-title">Techniques CSS à maîtriser</h2>
+        <p class="section-lead">
+            Ce projet vous impose de dépasser le CSS basique. <br> Voici les concepts avancés que vous devrez 
+            comprendre et implémenter. <br> Chacun d'eux constitue un point d'évaluation potentiel lors 
+            de votre passage devant le jury.
+        </p>
+
+        <div class="grid-2">
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon card-icon--rose"><i class="bi bi-hash" aria-hidden="true"></i></div>
+                    <div><div class="card-title">:target</div></div>
+                </div>
+                <p>
+                    Le pseudo-sélecteur <code>:target</code> sélectionne l'élément dont l'<code>id</code> correspond au 
+                    fragment de l'URL après le <code>#</code>. <br> C'est le mécanisme qui permet de naviguer entre les pages 
+                    sans JavaScript. <br> Combiné avec <code>body:has()</code>, vous pouvez masquer toutes les pages sauf celle ciblée.
+                </p>
+                <span class="tag tag--rose">Navigation</span>
+                <span class="tag tag--gold">Indispensable</span>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon card-icon--sky"><i class="bi bi-toggle-on" aria-hidden="true"></i></div>
+                    <div><div class="card-title">:checked ~</div></div>
+                </div>
+                <p>
+                    Le sélecteur <code>:checked</code> détecte si un <code>input</code> <br> (radio ou checkbox) est coché. <br> 
+                    Le combinateur <code>~</code> (frère général) permet alors de cibler et styliser n'importe quel élément 
+                    frère suivant. <br> C'est la base des onglets et du système de complétion des tâches.
+                </p>
+                <span class="tag tag--sky">Onglets</span>
+                <span class="tag tag--emerald">Todo check</span>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon card-icon--violet"><i class="bi bi-diagram-3" aria-hidden="true"></i></div>
+                    <div><div class="card-title">:has()</div></div>
+                </div>
+                <p>
+                    Le sélecteur <code>:has()</code> est un sélecteur « parent » : il sélectionne un élément en fonction 
+                    de ce qu'il <em>contient</em>. <br> Par exemple : <code> <br>.todo-item:has(.check:checked)</code> permet de changer 
+                    le fond de tout le conteneur quand la checkbox est cochée. <br> C'est le « Saint Graal » du CSS moderne.
+                </p>
+                <span class="tag tag--violet">CSS Moderne</span>
+                <span class="tag tag--gold">Puissant</span>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon card-icon--emerald"><i class="bi bi-chevron-expand" aria-hidden="true"></i></div>
+                    <div><div class="card-title">&lt;details&gt; / &lt;summary&gt;</div></div>
+                </div>
+                <p>
+                    Les éléments HTML5 <code>&lt;details&gt;</code> et <code>&lt;summary&gt;</code> créent un widget 
+                    d'affichage/masquage natif sans CSS ni JS. <br> Le <code>&lt;summary&gt;</code> est le bouton qui ouvre/ferme 
+                    le contenu. <br> Vous pouvez styliser le marqueur et l'état <code>[open]</code> en CSS.
+                </p>
+                <span class="tag tag--emerald">HTML5 natif</span>
+                <span class="tag tag--sky">Édition</span>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon card-icon--gold"><i class="bi bi-check-circle" aria-hidden="true"></i></div>
+                    <div><div class="card-title">:valid / :invalid</div></div>
+                </div>
+                <p>
+                    Les pseudo-classes de validation CSS permettent de styliser les champs de formulaire en fonction de leur 
+                    état de validation HTML5 <br> (<code>required</code>, <code>type="email"</code>, <code>minlength</code>…). <br> 
+                    Bordure verte si valide, rouge si invalide <br> — sans une seule regex JavaScript.
+                </p>
+                <span class="tag tag--gold">Formulaires</span>
+                <span class="tag tag--rose">Validation</span>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon card-icon--rose"><i class="bi bi-grid-3x3" aria-hidden="true"></i></div>
+                    <div><div class="card-title">CSS Custom Properties</div></div>
+                </div>
+                <p>
+                    Les variables CSS (<code>--color-primary</code>, <code>--radius-lg</code>…) centralisent les valeurs 
+                    réutilisables dans un bloc <code>:root</code>. <br> Elles garantissent la cohérence visuelle et facilitent 
+                    la maintenance. <br> Le jury appréciera cette approche professionnelle.
+                </p>
+                <span class="tag tag--violet">Maintenabilité</span>
+                <span class="tag tag--gold">Pro</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5 — ACCESSIBILITÉ
+    ==================================================================== -->
+    <section class="section" id="accessibilite" aria-label="Exigences d'accessibilité">
+        <span class="section-number" aria-hidden="true">05</span>
+        <h2 class="section-title">Exigences d'accessibilité</h2>
+        <p class="section-lead">
+            L'accessibilité n'est pas une option — c'est une obligation légale (RGAA) et un critère d'évaluation 
+            du titre professionnel. <br> Chaque élément interactif doit être utilisable au clavier et compréhensible 
+            par un lecteur d'écran.
+        </p>
+
+        <div class="card">
+            <ul class="checklist">
+                <li>
+                    <i class="bi bi-check2-square" aria-hidden="true"></i>
+                    <div><strong>Lien d'évitement</strong> <br> — Un lien « Aller au contenu principal » en haut de page, visible au focus clavier (<code>.skip-link</code>)</div>
+                </li>
+                <li>
+                    <i class="bi bi-check2-square" aria-hidden="true"></i>
+                    <div><strong>HTML sémantique</strong> <br> — Utiliser <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;time&gt;</code>, <code>&lt;form&gt;</code> correctement</div>
+                </li>
+                <li>
+                    <i class="bi bi-check2-square" aria-hidden="true"></i>
+                    <div><strong>Attributs ARIA</strong> <br> — <code>role="tablist"</code>, <code>role="tabpanel"</code>, <code>role="list"</code>, <code>role="listitem"</code>, <code>aria-label</code> sur chaque zone interactive</div>
+                </li>
+                <li>
+                    <i class="bi bi-check2-square" aria-hidden="true"></i>
+                    <div><strong>Focus visible</strong> <br> — Outline <code>:focus-visible</code> de 3px sur tous les éléments interactifs (inputs, liens, labels, boutons)</div>
+                </li>
+                <li>
+                    <i class="bi bi-check2-square" aria-hidden="true"></i>
+                    <div><strong>Classe sr-only</strong> <br> — Textes visibles uniquement par les lecteurs d'écran pour enrichir le contexte</div>
+                </li>
+                <li>
+                    <i class="bi bi-check2-square" aria-hidden="true"></i>
+                    <div><strong>prefers-reduced-motion</strong> <br> — Désactiver toutes les animations si l'utilisateur a activé cette préférence système</div>
+                </li>
+                <li>
+                    <i class="bi bi-check2-square" aria-hidden="true"></i>
+                    <div><strong>aria-hidden="true"</strong> <br> — Sur toutes les icônes décoratives (Bootstrap Icons) pour ne pas polluer la lecture</div>
+                </li>
+                <li>
+                    <i class="bi bi-check2-square" aria-hidden="true"></i>
+                    <div><strong>Labels explicites</strong> <br> — Chaque <code>&lt;input&gt;</code> est associé à un <code>&lt;label&gt;</code> via l'attribut <code>for</code></div>
+                </li>
+                <li>
+                    <i class="bi bi-check2-square" aria-hidden="true"></i>
+                    <div><strong>Contrastes</strong> <br> — Ratio minimum de 4.5:1 pour le texte courant et 3:1 pour le texte large (WCAG AA)</div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="callout callout--critical">
+            <i class="bi bi-shield-exclamation" aria-hidden="true"></i>
+            <div class="callout-content">
+                <div class="callout-title" style="font-size: 18px;">Attention — Point éliminatoire potentiel</div>
+                <div class="callout-body">
+                    L'absence de lien d'évitement, de labels sur les formulaires, ou d'attributs ARIA sur les zones 
+                    interactives constitue un manquement grave aux critères d'accessibilité du référentiel DWWM. <br> 
+                    Le jury peut considérer ces omissions comme éliminatoires.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6 — PLAN DE DÉVELOPPEMENT
+    ==================================================================== -->
+    <section class="section" id="etapes" aria-label="Plan de développement">
+        <span class="section-number" aria-hidden="true">06</span>
+        <h2 class="section-title">Plan de développement</h2>
+        <p class="section-lead">
+            Suivez cet ordre de réalisation pour construire l'application méthodiquement. <br> 
+            Chaque étape s'appuie sur la précédente. <br> Ne passez pas à la suivante tant que 
+            l'étape en cours n'est pas fonctionnelle et testée.
+        </p>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot timeline-dot--gold"></div>
+                <div class="timeline-title">Étape 1 — Structure HTML de base</div>
+                <div class="timeline-body">
+                    Créez le squelette HTML5 avec les balises <code>&lt;!DOCTYPE&gt;</code>, <code>&lt;html&gt;</code>, 
+                    <code>&lt;head&gt;</code> (meta, titre, lien Bootstrap Icons), <code>&lt;body&gt;</code>. 
+                    Ajoutez les <strong>3 conteneurs de pages</strong> (<code>#login</code>, <code>#app</code>, <code>#profile</code>) 
+                    avec leur structure sémantique interne. <br> Ajoutez le <strong>lien d'évitement</strong>.
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot timeline-dot--violet"></div>
+                <div class="timeline-title">Étape 2 — Variables CSS &amp; styles de base</div>
+                <div class="timeline-body">
+                    Définissez les <strong>variables CSS</strong> dans <code>:root</code> (couleurs, dégradés, rayons, ombres). <br> 
+                    Appliquez le <strong>reset</strong> (<code>*, *::before, *::after</code>), le <strong>fond dégradé</strong> sur le body, 
+                    et les styles de base <br> (typographie, <code>scroll-behavior</code>). <br> Stylisez les <strong>boutons</strong> et les 
+                    <strong>champs de formulaire</strong> globalement.
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot timeline-dot--rose"></div>
+                <div class="timeline-title">Étape 3 — Navigation :target entre les pages</div>
+                <div class="timeline-body">
+                    Implémentez le système de navigation CSS-Only. <br> Par défaut, <strong><code>#login</code> est visible</strong>. 
+                    Utilisez <code>body:has(#app:target) #login { display: none; }</code> et ses variantes pour les 3 pages. <br> 
+                    Testez que les <strong>liens de navigation</strong> fonctionnent correctement entre les 3 vues.
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot timeline-dot--sky"></div>
+                <div class="timeline-title">Étape 4 — Page Login avec onglets radio</div>
+                <div class="timeline-body">
+                    Construisez le <strong>conteneur d'authentification</strong> : en-tête dégradé, onglets radio (Connexion / Inscription), 
+                    formulaires avec validation CSS (<code>:valid</code> / <code>:invalid</code>). <br> Le bouton « Connexion » est un 
+                    <strong><code>&lt;a href="#app"&gt;</code></strong> stylé en bouton gradient.
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot timeline-dot--emerald"></div>
+                <div class="timeline-title">Étape 5 — Page App (tâches)</div>
+                <div class="timeline-body">
+                    Créez l'en-tête avec statistiques, la zone d'ajout, puis les <strong>6 tâches de démo</strong> avec checkbox, 
+                    badges de priorité, bordures latérales colorées, et <strong><code>&lt;details&gt;/&lt;summary&gt;</code></strong> 
+                    pour l'édition. Implémentez le style <code>:checked</code> <br> (barré + fond vert). <br> 
+                    Pré-cochez <strong>2 tâches</strong> avec l'attribut <code>checked</code>.
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot timeline-dot--violet"></div>
+                <div class="timeline-title">Étape 6 — Page Profil avec onglets</div>
+                <div class="timeline-body">
+                    Réutilisez la technique des <strong>radios</strong> pour 3 onglets (Vue d'ensemble / Modifier / Mot de passe). <br> 
+                    Intégrez l'avatar avec initiale, la <strong>grille CSS Grid</strong> de statistiques (<code>auto-fit + minmax</code>), 
+                    les informations de compte, et les formulaires de modification.
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot timeline-dot--gold"></div>
+                <div class="timeline-title">Étape 7 — Responsive &amp; finitions</div>
+                <div class="timeline-body">
+                    Ajoutez les <strong>media queries</strong> (<code>max-width: 600px</code> et <code>480px</code>) pour adapter 
+                    l'affichage mobile. Implémentez la <strong>scrollbar personnalisée</strong>, le bouton 
+                    <strong>retour en haut</strong> (lien ancre <code>#top</code>), et <strong>prefers-reduced-motion</strong>. <br>
+                    Testez sur mobile, tablette et desktop.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 7 — LIVRABLES & CRITÈRES
+    ==================================================================== -->
+    <section class="section" id="livrables" aria-label="Livrables et critères d'évaluation">
+        <span class="section-number" aria-hidden="true">07</span>
+        <h2 class="section-title">Livrables &amp; Critères d'évaluation</h2>
+        <p class="section-lead">
+            Voici exactement ce que vous devez remettre et les critères sur lesquels 
+            le jury évaluera votre travail.
+        </p>
+
+        <div class="grid-2">
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon card-icon--gold"><i class="bi bi-folder-check" aria-hidden="true"></i></div>
+                    <div>
+                        <div class="card-title">Livrables attendus</div>
+                    </div>
+                </div>
+                <ul>
+                    <li>Un fichier unique <code>index.html</code> contenant tout le HTML et le CSS <br> (styles dans une balise <code>&lt;style&gt;</code>)</li>
+                    <li>Aucune balise <code>&lt;script&gt;</code>, aucun attribut événementiel JavaScript</li>
+                    <li>Seule dépendance externe autorisée : <strong>Bootstrap Icons</strong> (via CDN)</li>
+                    <li>Code abondamment commenté en français (chaque section, chaque technique)</li>
+                    <li>Minimum 6 tâches de démonstration pré-remplies avec des priorités variées</li>
+                    <li>Données de profil pré-remplies cohérentes (nom, email, date)</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon card-icon--emerald"><i class="bi bi-clipboard-check" aria-hidden="true"></i></div>
+                    <div>
+                        <div class="card-title">Critères de notation</div>
+                    </div>
+                </div>
+                <ul>
+                    <li><strong>HTML sémantique</strong> — Utilisation correcte des balises HTML5 et des attributs ARIA</li>
+                    <li><strong>CSS avancé</strong> — Maîtrise de <code>:target</code>, <code>:checked</code>, <code>:has()</code>, <code>:valid/:invalid</code></li>
+                    <li><strong>Accessibilité</strong> — Conformité WCAG AA (skip link, focus, ARIA, contrastes)</li>
+                    <li><strong>Responsive</strong> — Rendu correct sur mobile (320px), tablette et desktop</li>
+                    <li><strong>Qualité du code</strong> — Variables CSS, organisation, commentaires explicatifs</li>
+                    <li><strong>Qualité visuelle</strong> — Design soigné, dégradés, transitions, cohérence graphique</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="callout callout--success">
+            <i class="bi bi-star" aria-hidden="true"></i>
+            <div class="callout-content">
+                <div class="callout-title" style="font-size: 18px;">Bonus appréciés par le jury</div>
+                <div class="callout-body">
+                    — Scrollbar personnalisée <br> — Animations CSS subtiles et respectant <code>prefers-reduced-motion</code> <br> — 
+                     Validation visuelle des formulaires en temps réel avec <code>:placeholder-shown</code> <br> — 
+                    Utilisation créative des dégradés et des ombres <br> — Code structuré avec des sections clairement délimitées 
+                    par des commentaires.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================================
+         CONCLUSION
+    ==================================================================== -->
+    <section class="conclusion-section" aria-label="Conclusion et prochaine étape">
+        <div class="conclusion-content">
+            <div class="conclusion-icon" aria-hidden="true">
+                <i class="bi bi-rocket-takeoff"></i>
+            </div>
+
+            <h2 class="conclusion-title">
+                Vous avez toutes les clés.<br>
+                <span style="background: linear-gradient(135deg, var(--gold-300), var(--gold-500)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">
+                    À vous de construire.
+                </span>
+            </h2>
+
+            <p class="conclusion-text">
+                Ce projet est bien plus qu'un exercice technique <br> — c'est la démonstration que vous maîtrisez 
+                les <strong>fondamentaux du développement front-end</strong>. <br> Chaque sélecteur CSS que vous écrirez, 
+                chaque balise sémantique que vous poserez, chaque attribut ARIA que vous ajouterez sera 
+                la preuve concrète de votre compétence devant le jury.
+            </p>
+
+            <p class="conclusion-text">
+                Ne cherchez pas la perfection dès le premier caractère. <br> Avancez <strong>étape par étape</strong>, 
+                testez régulièrement et faites confiance à ce que vous avez appris. <br> Vous partez d'un fichier vide — 
+                et vous allez en faire une application complète. <br> C'est exactement ce qu'on attend d'un 
+                <strong>développeur web professionnel</strong>.
+            </p>
+
+            <p class="conclusion-text" style="color: var(--text-primary); font-weight: 500;">
+                Votre formateur est là pour vous guider, pas pour coder à votre place. <br> 
+                Osez, expérimentez, cassez, réparez — c'est comme ça qu'on apprend.
+                <strong>Bonne chance à chacune et chacun d'entre vous.</strong>
+            </p>
+
+            <div class="next-badge">
+                <i class="bi bi-lightning-charge" aria-hidden="true"></i>
+                <div style="text-align: left;">
+                    <div style="font-size: 12px; opacity: 0.7; margin-bottom: 2px;">PROCHAINE ÉTAPE</div>
+                    <div>Phase 2 — <strong>JavaScript interactif</strong> avec localStorage &amp; persistance DOM</div>
+                </div>
+            </div>
+
+            <p class="conclusion-text" style="margin-top: 32px; font-size: 1.1rem;">
+                Une fois cette version CSS-Only validée, vous passerez à la <strong>phase 2</strong> du projet : <br>
+                l'ajout progressif de <strong>JavaScript</strong> pour rendre l'application pleinement fonctionnelle. <br> 
+                Vous implémenterez un système d'authentification avec <strong>localStorage</strong>, 
+                la <strong>persistance des données</strong> (utilisateurs, tâches) entre les sessions, 
+                la manipulation dynamique du <strong>DOM</strong> pour créer, modifier et supprimer des tâches en temps réel, 
+                et des <strong>interactions avancées</strong> <br> (filtres dynamiques, statistiques en direct, sons Web Audio API). <br>
+                La base HTML/CSS solide que vous construisez aujourd'hui sera le socle parfait 
+                sur lequel viendront se greffer toutes ces fonctionnalités.
+            </p>
+        </div>
+    </section>
+
+    <!-- ====================================================================
+         FOOTER
+    ==================================================================== -->
+    <footer class="footer">
+        <p>
+            <strong>MODE 83</strong> — Centre de formation numérique et des innovations · Draguignan, Var<br>
+            Cahier des charges rédigé par <strong>Jean-Claude Lugo</strong>, formateur Développeur Web &amp; Concepteur d'interfaces numériques<br>
+            Formation DWWM — Titre Professionnel Niveau 5 — Année 2026-2027
+        </p>
+    </footer>
+    <!-- ====================================================================
+         FOOTER
+    ==================================================================== -->
+
+    <!-- BOUTON RETOUR HAUT DE PAGE -->
+    <button class="btn-top" id="btnTop" type="button" aria-label="Retour en haut de la page" title="Retour en haut de la page">
+        <span class="ring" aria-hidden="true"></span>
+        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"/>
+        </svg>
+    </button>
+    <!-- BOUTON RETOUR HAUT DE PAGE -->
+
+    <script src="js/script.js"></script>
+      <script>
+    
+    </script>
+
+
+
+
+</body>
+</html>
